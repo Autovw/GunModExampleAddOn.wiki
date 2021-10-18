@@ -35,7 +35,7 @@ File > Clone repository > select the repository > Clone.
 **Clone using Git / IntelliJ IDEA** \
 File > New > Project from Version Control... > *enter your repository URL* > Clone.
 
-## Import the project
+## Importing the project into your IDE
 
 **IntelliJ IDEA** \
 Go into the repository folder and press right-click and select 'Open as IntelliJ IDEA Project'. \
@@ -52,5 +52,9 @@ Open Eclipse: File > New... > Project > General / Project > *follow the steps* >
 
 Do whatever Eclipse wants you to do to import a Gradle project.
 
+## Importing the Gradle project
 
-Documentation is a work in progress
+This process should start automatically depending on which IDE you are using. \
+Depending on your internet connection this should only take up to a couple of minutes.
+
+### Done? [Move on to the next page](https://github.com/Autovw/GunModExampleAddOn/wiki/Creating-your-own-add-on)!
