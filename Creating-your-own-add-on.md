@@ -26,3 +26,48 @@ Your mod_id should now be the same in the following places:
 * ``gradle.properties``
 * ``mods.toml``
 * ``YourMainModClass.java``
+
+## Configuring the mods.toml
+
+You've already renamed entered a modId in the mods.toml, now it's time to configure the file.
+There should be lots of commented text and even more documentation can be found on the [Forge Docs](https://mcforge.readthedocs.io/en/1.16.x/gettingstarted/structuring/#the-modstoml-file).
+
+**license** \
+If you are making a Gun Mod / Obfuscate add-on you should be using the [GNU General Public License v3.0](https://choosealicense.com/licenses/gpl-3.0/) license.
+One of the license requirements is that your mod *has* to be open-source.
+
+**issueTrackerURL** \
+Enter a link to a place where people can report bugs and issues.
+
+**displayName** \
+The displayName is the name of the mod listed in the **Mods** menu.
+
+**[updateJSONURL](https://mcforge.readthedocs.io/en/1.16.x/gettingstarted/autoupdate/)** 
+
+**displayURL** \
+This URL can point to your website, place where people can download your mod ~~or to Never Gonna Give You Up~~.
+
+**logoFile** \
+Can point to an image inside the JAR file.
+
+**credits** \
+Place to thank contributors and stuff.
+
+**authors** \
+The name(s) of the mod author(s).
+
+**description** \
+A fancy description.
+
+Also make sure to replace ``examplemod`` in the follow blocks:
+````toml
+[[dependencies.examplemod]]
+
+[modproperties.examplemod]
+````
+
+### mods.toml: Catalogue and Configured
+MrCrayfish has made it possible to add optional support for both Catalogue and Configured. \
+Documentation on how to change the icon/background can be found in the example mod's default mods.toml.
+
+###### Documentation is still a work in progress!
