@@ -16,9 +16,43 @@ I will be using IntelliJ IDEA in this tutorial, but use whatever you like.
 * [Git](https://git-scm.com/downloads) \
 *Help, what's git? Git is a version control system that makes working on and contributing to open-source projects a million times easier.* 
 
-### Setting up the project
+### Create a repository
 
 Make sure you are logged in to GitHub and go to the [GunModExampleAddOn repository](https://github.com/Autovw/GunModExampleAddOn). \
 Click on the green button that says 'Use this template', follow the steps, and create the repository.
+
+### Clone the repository
+
+**Clone manually using the Git command-line**
+
+Go to the directory where you want to have the cloned repository and open Git Bash there and enter the command below:
+```
+git clone https://www.github.com/your-username/repository-name.git
+```
+
+**Clone using Git / [GitHub Desktop](https://desktop.github.com)**
+
+File > Clone repository > select the repository > Clone.
+
+**Clone using Git / IntelliJ IDEA**
+
+File > New > Project from Version Control... > *enter your repository URL* > Clone.
+
+### Import the project
+
+**IntelliJ IDEA** \
+Go into the repository folder and press right-click and select 'Open as IntelliJ IDEA Project'. \
+Or... \
+Open IntelliJ IDEA: File > Open... > *navigate to the folder* > OK.
+
+Make sure to press 'Trust project' when the pop-up 'Trust Gradle project' comes up.
+
+**Eclipse** \
+Open Eclipse: Import... > General / Existing Projects into Workspace > Next > *navigate to the folder* > Finish. \
+Or: \
+Open Eclipse: File > New... > Project > General / Project > *follow the steps* > right-click on the new project and choose: 'Import > General > File System...' > *navigate to the folder* > Finish. \
+~~If that doesn't work then just switch to IntelliJ IDEA.~~
+
+Do whatever Eclipse wants you to do to import a Gradle project.
 
 Documentation is a work in progress
