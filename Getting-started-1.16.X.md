@@ -1,9 +1,9 @@
-### About
+## About
 This tutorial will cover how to create an add-on for MrCrayfish's Gun Mod using [Autovw's template](https://github.com/Autovw/GunModExampleAddOn). \
 It is recommended to have at least some experience in Java or Minecraft modding. This is *not* a Java tutorial. \
 I will be using IntelliJ IDEA in this tutorial, but use whatever you like.
 
-### Requirements
+## Requirements
 * [GitHub account](https://www.github.com/join)
 * [IntelliJ IDEA](https://www.jetbrains.com/idea/download) or [Eclipse IDE](https://www.eclipse.org/downloads/).
 * Java Development Kit 8 (JDK8) \
@@ -38,7 +38,7 @@ File > Clone repository > select the repository > Clone.
 
 File > New > Project from Version Control... > *enter your repository URL* > Clone.
 
-### Import the project
+## Import the project
 
 **IntelliJ IDEA** \
 Go into the repository folder and press right-click and select 'Open as IntelliJ IDEA Project'. \
