@@ -16,12 +16,12 @@ I will be using IntelliJ IDEA in this tutorial, but use whatever you like.
 * [Git](https://git-scm.com/downloads) \
 *Help, what's git? Git is a version control system that makes working on and contributing to open-source projects a million times easier.* 
 
-### Create a repository
+## Create a repository
 
 Make sure you are logged in to GitHub and go to the [GunModExampleAddOn repository](https://github.com/Autovw/GunModExampleAddOn). \
 Click on the green button that says 'Use this template', follow the steps, and create the repository.
 
-### Clone the repository
+## Clone the repository
 
 **Clone manually using the Git command-line**
 
